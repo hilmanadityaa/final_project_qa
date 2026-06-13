@@ -1,0 +1,43 @@
+{
+    "valid_username": "Admin",
+    "valid_password": "admin123",
+
+    "invalid_username": "Adminsalah",
+    "invalid_password": "admin123salah",
+
+    "uppercase_password": "ADMIN123",
+    "uppercase_username": "ADMIN",
+    "lowercase_username": "admin",
+
+    "whitespace": " ",
+
+    "valid_password_with_space": "admin123 ",
+    "valid_username_with_space": "Admin ",
+
+    "spesial_username": "@dmin",
+    "spesial_password": "@dmin123",
+
+    "employeeName": "Rebecca Harmony",
+    "employeeNameInvalid": "Bagas",
+    "jobtitle": "QA Engineer",
+    "location": "Texas R&D",
+    "locationNoMatch": "Pacific Office",
+
+    "new_password": "a@Admin123",
+    "invalid_confirm_password": "@Admin12345",
+    "new_password_not7": "admin1",
+    "new_password_letter": "adminonly",
+    "new_password_number": "12345678",
+
+    "candidateFirstName": "Hilman",
+    "candidateLastName": "Aditya",
+    "candidateEmail": "hilman.aditya@example.com",
+
+    "candidateFirstName2": "Budi",
+    "candidateLastName2": "Santoso",
+    "candidateEmail2": "budi.santoso@example.com",
+
+    "candidateEmailInvalid": "hilman.aditya@invalid",
+
+    "vacancyName": "QA Engineer"
+}
